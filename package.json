@@ -1,0 +1,13 @@
+{
+  "name": "keyboard-flags",
+  "type": "module",
+  "private": true,
+  "version": "1.0.4",
+  "author": "JOD",
+  "scripts": {
+    "test": "make test",
+    "build": "make zip",
+    "nested": "make nested"
+  },
+  "license": "GPL-3.0-only"
+}

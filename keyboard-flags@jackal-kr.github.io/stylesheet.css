@@ -1,0 +1,7 @@
+/* Leave the native switcher geometry and selection styling intact.
+ * A color emoji needs more horizontal room than a single Latin glyph. */
+.input-source-switcher-symbol StLabel {
+    font-size: 26pt;
+    font-weight: normal;
+    letter-spacing: 0;
+}

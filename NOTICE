@@ -1,0 +1,12 @@
+Keyboard Flags
+Copyright (C) 2026 JOD
+SPDX-License-Identifier: GPL-3.0-only
+
+The country names and codes in countries.js were adapted from Debian iso-codes
+(ISO 3166-1), with shorter display names and an entry for Kosovo.
+Source: https://salsa.debian.org/iso-codes-team/iso-codes
+Copyright © 2001-2008 Alastair McKinstry
+Copyright © 2004-2016 Christian Perrier
+Copyright © 2005-2025 Dr. Tobias Quathamer
+SPDX-License-Identifier: LGPL-2.1-or-later
+See COPYING.LESSER. Emoji glyphs are provided by the system font.
