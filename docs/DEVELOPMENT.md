@@ -19,6 +19,6 @@ Link for development is an alternative for an empty install location. It refuses
 ## Release checklist
 
 1. Update package.json and the extension metadata version-name together. Increment the integer metadata version for each new GNOME upload. Update README and CHANGELOG.
-2. Run `./scripts/package-release.sh v1.0.4` with the intended tag. Verify the panel, menu and switcher in the nested session. CI tests the JavaScript logic and packaging only.
-3. Commit the reviewed files and push to GitHub. Branch pushes and pull requests build an artifact. A pushed tag matching the version, such as `v1.0.4`, also creates a draft GitHub release containing the ZIP and SHA-256 checksum.
+2. Run `./scripts/package-release.sh v1.1.0` with the intended tag. Verify the panel, menu and switcher in the nested session. CI tests the JavaScript logic and packaging only.
+3. Commit the reviewed files and push to GitHub. Branch pushes and pull requests build an artifact. A pushed tag matching the version, such as `v1.1.0`, also creates a draft GitHub release containing the ZIP and SHA-256 checksum.
 4. Review the draft, add user-facing notes and publish when ready. GitHub Actions needs permission to write release contents for this step.

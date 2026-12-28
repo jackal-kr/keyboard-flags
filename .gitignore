@@ -1,5 +1,3 @@
-schemas/gschemas.compiled
+gschemas.compiled
 *.zip
 dist/
-
-**/gschemas.compiled

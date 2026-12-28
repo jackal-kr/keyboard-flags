@@ -13,6 +13,14 @@ export default class Preferences extends ExtensionPreferences {
         const inputs = new Gio.Settings({schema_id: 'org.gnome.desktop.input-sources'});
         const page = new Adw.PreferencesPage();
         window.add(page);
+        const motion = new Adw.PreferencesGroup();
+        const toggle = new Adw.SwitchRow({
+            title: "Wave flags in Super+Space",
+            subtitle: "Requires GNOME animations. The panel and menu stay still.",
+        });
+        settings.bind("wave-flags", toggle, "active", Gio.SettingsBindFlags.DEFAULT);
+        motion.add(toggle);
+        page.add(motion);
         const group = new Adw.PreferencesGroup({
             title: 'Keyboard flags',
             description: 'Choose a country for each input source. Changes apply immediately. Reopen this window after adding layouts.',

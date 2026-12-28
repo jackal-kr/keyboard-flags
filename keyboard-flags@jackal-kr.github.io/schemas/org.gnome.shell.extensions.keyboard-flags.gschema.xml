@@ -1,5 +1,6 @@
 <schemalist>
  <schema id="org.gnome.shell.extensions.keyboard-flags" path="/org/gnome/shell/extensions/keyboard-flags/">
+  <key name="wave-flags" type="b"><default>true</default><summary>Wave flags in the input switcher</summary></key>
   <key name="overrides" type="a{ss}">
    <default>{}</default>
    <summary>Input source to country code, or a dash for the original label</summary>

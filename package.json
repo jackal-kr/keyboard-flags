@@ -2,7 +2,7 @@
   "name": "keyboard-flags",
   "type": "module",
   "private": true,
-  "version": "1.0.4",
+  "version": "1.1.0",
   "author": "JOD",
   "scripts": {
     "test": "make test",

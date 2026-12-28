@@ -1,3 +1,7 @@
+## 1.1.0
+
+Optional waving system emoji in Super+Space. The panel and menu stay static.
+
 ## 1.0.4
 
 Added licensing, screenshots, automated checks and draft release packaging.

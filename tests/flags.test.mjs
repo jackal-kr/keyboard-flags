@@ -37,3 +37,23 @@ prepareSymbols(tree, canvas);
 assert.deepEqual(tiles.map(t => t.child), [{flag:'🇺🇸'},{flag:'🇵🇱'},{flag:'🇷🇺'},{text:'en'}]);
 prepareSymbols(tree, () => assert.fail("Already rendered flag replaced twice"));
 console.log('Popup replacement mock PASS');
+import {offset, WaveClock} from '../keyboard-flags@jackal-kr.github.io/wave.js';
+for (let frame=0; frame<48; frame++) {
+    assert.equal(Math.abs(offset(0,96,frame/30)),0);
+    assert.ok(Math.abs(offset(1,96,frame/30)) < 5.4);
+}
+assert.ok(Math.abs(offset(1,96,0)-offset(1,96,1.6))<1e-8);
+let jobs=0, paints=0, tick;
+const clock=new WaveClock(fn=>{tick=fn; return ++jobs;},()=>jobs--,()=>0);
+const areas=sources.map(()=>({queue_repaint(){paints++;}}));
+areas.forEach(a=>clock.add(a));
+assert.equal(jobs,1);
+tick();
+assert.equal(paints,3);
+areas.forEach(a=>clock.remove(a));
+assert.equal(jobs,0);
+clock.add(areas[0]);
+clock.destroy();
+clock.add(areas[1]);
+assert.equal(jobs,0);
+console.log('Wave and timer checks PASS');

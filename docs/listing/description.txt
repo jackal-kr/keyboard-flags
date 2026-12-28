@@ -1,0 +1,3 @@
+Keyboard Flags
+
+See your active keyboard layout in the GNOME top panel, input menu and Super+Space switcher. Use automatic country flags, choose a different flag for each layout or keep the original label. Uses system emoji and preserves your keyboard shortcuts.
