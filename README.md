@@ -8,11 +8,9 @@ See the active keyboard layout at a glance. Keyboard Flags uses your system’s 
 
 Hold **Super** (the Windows key) and tap **Space** to cycle through layouts. Release **Super** to select the highlighted layout.
 
-![GNOME keyboard switcher showing English (US), Polish and German flags with Polish highlighted](docs/screenshots/switcher.png)
-
-| Top panel | Keyboard menu |
-| --- | --- |
-| ![US flag in the GNOME panel](docs/screenshots/panel.png) | ![Polish selected among English, Polish and German](docs/screenshots/menu.png) |
+| Top panel | Keyboard menu | Popup |
+| --- | --- | --- |
+| ![US flag in the GNOME panel](docs/screenshots/panel.png) | ![Polish selected among English, Polish and German](docs/screenshots/menu.png) | ![GNOME keyboard switcher showing English (US), Polish and German flags with Polish highlighted](docs/screenshots/switcher.png) |
 
 ## Install
 
